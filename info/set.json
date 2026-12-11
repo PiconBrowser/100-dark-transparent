@@ -1,0 +1,13 @@
+{
+  "id": "100-dark-transparent",
+  "title": "100x60 dark transparent",
+  "size": "100x60",
+  "logoArea": "86x46",
+  "type": "dark",
+  "background": "transparent",
+  "sample": "prosieben.png",
+  "files": 11646,
+  "updated": "2026-12-11T21:47:50Z",
+  "source": "picons/picons + PiconBrowser/extra-logos",
+  "status": "active"
+}
